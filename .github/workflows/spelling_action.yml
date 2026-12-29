@@ -1,0 +1,15 @@
+name: Spellcheck Action
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Spellcheck
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check Spelling
+        # You may pin to the exact commit or the version.
+        # uses: check-spelling/check-spelling@4d84e1a95afe6d8ca863d45630146e7163be392d
+        uses: check-spelling/check-spelling@v0.0.27
